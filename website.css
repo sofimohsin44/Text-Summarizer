@@ -1,0 +1,137 @@
+body {
+font-family: Arial, Helvetica, sans-serif;
+height: 3000px;
+font-size: 1rem;
+}
+
+
+
+.header{
+  display: flex;
+  background: linear-gradient(to right, #0f172a, #1e293b);
+  height: 400px;
+  padding: 50px 28px ;
+  justify-content: center;
+  text-align: center;
+}
+
+.header-text {
+  color: white;
+  font-weight: bold;
+  font-size: 40px;
+}
+
+.header-para {
+  color: white;
+  line-height: 23px;
+  font-size: 1.2rem;
+}
+
+span {
+  color: #1555bb;
+}
+
+.try-button {
+  padding: 12px 25px;
+  background-color: #4f46e5;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  margin-top: 20px;
+  cursor: pointer;
+  font-size: 1rem;
+  margin-bottom: 8px;
+}
+
+
+.short-para {
+  display: flex;
+  margin-bottom: -25px;
+  justify-content: space-around;
+  font-weight: bold;
+  font-size: 1.2rem;
+  color:#1555bb;
+
+}
+
+.key-para {
+  display: flex;
+  justify-content: space-around;
+  font-size: 1.2rem;
+  color: white;
+  margin-right: 20px;
+}
+
+
+.api {
+  display: flex;
+  padding: 20px;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  margin-bottom: 50px;
+  border-radius: 8px;
+  height: 200px;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.enter-text {
+  font-weight: bold;
+  font-size: 1.5rem;
+  color: rgb(31, 31, 31);
+}
+
+.save-text {
+  color: rgb(73, 73, 73);
+  margin-bottom: 10px;
+}
+
+.api-box {
+  padding: 8px 135px 8px 10px;
+  border-radius: 5px;
+  border: 1px solid grey;
+  font-size: 1.2rem;
+  margin-right: 10px;
+}
+
+.api-button {
+  padding: 9px 20px;
+  color: white;
+  font-size: 1rem;
+  background-color: rgb(52, 52, 185);
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.text-div {
+  margin: 50px auto; 
+  text-align: center;
+  height: 400px;
+  width: 70%;
+  padding: 50px;
+  border-radius: 12px;
+   box-shadow: 1px 1px 10px rgba(0, 0, 0, 0.2);
+}
+
+.text-box {
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  padding: 10px;
+  font-size: 1rem;
+  height: 22px;
+  width: 559px;
+  width: 100%;
+  /* box-sizing: border-box; */
+}
+
+.summary-btn {
+    padding: 10px 20px;
+    font-size: 1rem;
+    background-color: #4f46e5;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin: 5px;
+}
